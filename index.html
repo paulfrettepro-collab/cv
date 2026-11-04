@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Fretté – Resume</title>
+<meta name="description" content="Paul Fretté: applied AI and data, enterprise adoption and delivery. Nantes, France.">
+<style>
+  @page { size: A4; margin: 11mm 14mm 10mm; }
+  :root { --ink: #1b1b1b; --muted: #4a4a4a; --accent: #1f3a5f; --rule: #c9d1db; --page-bg: #eef1f4; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--page-bg); }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink);
+         font-size: 9.7pt; line-height: 1.33; background: #fff; }
+  header { margin-bottom: 7pt; }
+  h1 { font-size: 19pt; font-weight: 700; letter-spacing: -0.2pt; color: var(--accent); }
+  .headline { font-size: 10.6pt; font-weight: 500; color: var(--muted); margin-top: 1pt; }
+  .contact { font-size: 8.9pt; color: var(--muted); margin-top: 4pt; }
+  .contact a { color: var(--muted); text-decoration: none; }
+  .contact .sep { margin: 0 5pt; color: #9aa3ad; }
+  .contact .ci { white-space: nowrap; }
+  h2 { font-size: 9.6pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.9pt;
+       color: var(--accent); border-bottom: 0.8pt solid var(--accent); padding-bottom: 2pt;
+       margin: 8pt 0 4pt; }
+  .job { margin-bottom: 5pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .role { font-weight: 600; }
+  .org { font-weight: 400; color: var(--muted); }
+  .dates { font-size: 9pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  ul { list-style: none; margin-top: 2pt; }
+  li { position: relative; padding-left: 10pt; margin: 1.6pt 0; }
+  li::before { content: ""; position: absolute; left: 1.5pt; top: 0.62em; width: 3pt; height: 3pt;
+               border-radius: 50%; background: var(--accent); }
+  .project { margin-bottom: 5pt; break-inside: avoid; }
+  .project .name { font-weight: 600; }
+  .project .link { color: var(--muted); font-size: 9pt; }
+  .project .link a { color: var(--muted); }
+  .skills p { margin: 1.5pt 0; }
+  .skills b { font-weight: 600; }
+  .two { display: flex; gap: 18pt; }
+  .two > div { flex: 1; }
+  .small { font-size: 9.2pt; color: var(--muted); }
+  .download { display: none; }
+  @media screen and (max-width: 899px) { .download { display: block; } }
+
+  @media screen and (min-width: 900px) {
+    body { max-width: 210mm; margin: 24px auto; padding: 13mm 15mm 12mm;
+           box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); font-size: 10.2pt; }
+    .download { display: block; text-align: right; font-size: 9.5pt; margin-bottom: 4pt; }
+    .download a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+  }
+  @media screen and (max-width: 640px) {
+    body { margin: 0; padding: 20px 16px; box-shadow: none; font-size: 15px; line-height: 1.45; }
+    h1 { font-size: 26px; }
+    .headline { font-size: 15px; }
+    .contact { font-size: 13.5px; line-height: 1.6; }
+    .contact .ci { display: block; }
+    .contact .sep { display: none; }
+    h2 { font-size: 13px; margin-top: 18px; }
+    .job-head { flex-direction: column; gap: 0; }
+    .dates, .project .link { font-size: 13px; }
+    .project .link a { overflow-wrap: anywhere; }
+    .two { flex-direction: column; gap: 0; }
+    .download { text-align: left; font-size: 14px; margin-bottom: 12px; }
+  }
+  @media print {
+    html { background: #fff; }
+    body { max-width: none; margin: 0; padding: 0; box-shadow: none; font-size: 9.7pt;
+           zoom: 0.94; }
+    .download { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="download"><a href="Paul_Frette_CV.pdf">Download PDF</a></div>
+<header>
+  <h1>Paul Fretté</h1>
+  <div class="headline">Applied AI &amp; Data | Enterprise Adoption and Delivery</div>
+  <div class="contact">
+    <span class="ci">Near Nantes, France</span><span class="sep">|</span><span class="ci"><a href="mailto:paul.frette.pro@gmail.com">paul.frette.pro@gmail.com</a></span><span class="sep">|</span><span class="ci"><a href="https://www.linkedin.com/in/paul-frette-20a74b110">linkedin.com/in/paul-frette-20a74b110</a></span><span class="sep">|</span><span class="ci"><a href="https://github.com/paulfrettepro-collab">github.com/paulfrettepro-collab</a></span>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p>I help organizations adopt AI: I configure and deploy AI agents on an enterprise
+platform, build the data pipelines and internal tools around them, and I designed the GenAI adoption program that has trained
+more than 400 people (170+ by me). Before that, seven years at Signify in enterprise accounts and product management, including
+the national Salesforce CRM enablement program that turned the tool into everyday use for 80 sales reps.</p>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="role">Data Engineer &amp; AI Consultant / Trainer</span> <span class="org">· Data Inceptio, AI &amp; data consultancy, Nantes</span></div>
+    <div class="dates">Nov 2025 – Present</div>
+  </div>
+  <ul>
+    <li>Design data pipelines (ELT on GCP) and configure, deploy and support RAG-based AI agents for client organizations on an enterprise AI-agent platform.</li>
+    <li>Support a French regional government's AI-agent platform rollout, advising its teams on model choice and prompt design.</li>
+    <li>Designed the GenAI adoption program delivered to more than 400 people; personally trained more than 170, from SME teams to that government's managers and directors (rated 4.90/5 across 154 evaluations; 154/154 would recommend it).</li>
+    <li>Built and operate the internal training-analytics app (Python, Streamlit, Plotly, Google Sheets API, deployed on Streamlit Cloud) tracking feedback from 12 client organizations, with a Claude-based assistant I built on the AI-agent platform.</li>
+    <li>Wrote product feedback to the platform vendor, with a working prototype; one item, a context-window display, is now live.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="role">Analytics Engineer / Data Architect (Freelance)</span> <span class="org">· Propriétés Privées, real-estate network</span></div>
+    <div class="dates">Jan 2025 – Jun 2025</div>
+  </div>
+  <ul>
+    <li>Consolidated 27 heterogeneous PostgreSQL sources (1.14M rows) into a modeled Customer Data Mart for marketing automation, delivered in 30 days.</li>
+    <li>Star schema documented in dbt; tested Airflow pipelines; Metabase dashboards; trained the marketing team.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="role">Career transition</span> <span class="org">· Nantes</span></div>
+    <div class="dates">2024</div>
+  </div>
+  <ul>
+    <li>Le Wagon, Nantes: full-time Data Analytics bootcamp (Oct–Dec 2024), then Teaching Assistant (December 2024).</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="role">Business Analyst IoT / Product Manager</span> <span class="org">· Signify (formerly Philips Lighting)</span></div>
+    <div class="dates">2022 – 2023</div>
+  </div>
+  <ul>
+    <li>Owned a 631-SKU portfolio generating €41M revenue (+5% YoY): data-driven pricing, forecasting and roadmap; Power BI dashboards for leadership; 10 technical recommendations validated by R&amp;D.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="role">Key Account Manager (IoT) / CRM Data Analyst</span> <span class="org">· Signify (formerly Philips Lighting)</span></div>
+    <div class="dates">2016 – 2022</div>
+  </div>
+  <ul>
+    <li>Managed strategic major accounts (Bénéteau, BNP Paribas, Doctolib, Sodebo, Lacroix Electronics) and grew the portfolio to €3.4M revenue (+160%); C-level reporting and negotiation.</li>
+    <li>Led the national Salesforce CRM methodology overhaul; trained 80 sales reps; ran 10 cross-functional workshops (Sales, Marketing, Support, IT).</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="project">
+  <div><span class="name">Personal always-on AI agent</span> <span class="link">· <a href="https://github.com/paulfrettepro-collab/personal-ai-system-showcase">github.com/paulfrettepro-collab/personal-ai-system-showcase</a></span></div>
+  <ul>
+    <li>Built on Claude Code and driven by voice from my phone since April 2026: hooks and MCP servers for mail, calendar and browser tasks, three-layer persistent memory, an independent watchdog (15+ health checks), automatic model fallback; every incident ends in a written post-mortem (20+ to date). Used daily.</li>
+    <li>Two native macOS tools in Swift, each with a public showcase: a floating assistant measured at 0.4–0.8 s to first token, and local-first dictation on whisper.cpp (Metal) (audio never leaves the machine), stop-to-text latency cut from 3.1 s to 1.5 s.</li>
+  </ul>
+</div>
+<div class="project">
+  <div><span class="name">ELT pipeline on BigQuery</span> <span class="link">· <a href="https://github.com/paulfrettepro-collab/battlefield_meta_aggregator">github.com/paulfrettepro-collab/battlefield_meta_aggregator</a></span></div>
+  <ul>
+    <li>Public code: scraping, medallion architecture, 44 dbt tests, CI/CD on GitHub Actions, zero infrastructure cost.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>AI &amp; LLM:</b> Claude API, Claude Code, MCP, RAG, AI agents, prompt and context engineering, enterprise AI-agent platforms (Swiftask, Microsoft Copilot), Salesforce Agentforce fundamentals (Trailhead, in progress)</p>
+  <p><b>Data &amp; cloud:</b> Python, SQL, dbt, Airflow, BigQuery, PostgreSQL, GCP, Docker, Git, GitHub Actions, Swift (macOS)</p>
+  <p><b>Customer-facing:</b> AI adoption programs and training design, discovery and workshop facilitation, C-level communication, change management, Salesforce CRM</p>
+  <p><b>Languages:</b> French (native), English (C1)</p>
+</div>
+
+<h2>Education</h2>
+<p><b>AI &amp; Big Data Developer, French RNCP Level 6</b> (RNCP 38616) · Le Wagon, Nantes · 2025</p>
+<p><b>Master's-level degree, French RNCP Level 7</b>, <i>Manager de la stratégie commerciale et marketing</i> · IDRAC, Nantes · 2018</p>
+</body>
+</html>
